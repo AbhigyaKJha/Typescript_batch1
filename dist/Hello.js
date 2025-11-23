@@ -1,0 +1,13 @@
+console.log('Hi');
+let a = 10;
+let b = 20;
+console.log('The Value of variable a is', a);
+console.log('The Value of variable b is', b);
+console.log(a == b);
+let fullname = "Abhigya";
+let fName = 'Abhigya';
+console.log(fullname);
+console.log(fName);
+let age = 37;
+let printNameWithAge = `Hello, my name is ${fullname} and I am ${age} old`;
+console.log(printNameWithAge);
